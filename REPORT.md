@@ -1,21 +1,21 @@
 # biterik/openbis-mcp-server — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fopenbis-mcp-server%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fopenbis-mcp-server%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-06T11:49:32Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-07T13:16:20Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2026-05-05 |
-| Tracked by repo-vitals since | 2026-06-22 (168 days)³ |
+| Tracked by repo-vitals since | 2026-06-22 (169 days)³ |
 
 
 ## Summary
 
 | Metric | 30 d | 90 d | 365 d |
 |---|---:|---:|---:|
-| Views | 30 | 119 | 162 |
-| Unique visitors¹ | 19 | 82 | 117 |
-| Clones | 199 | 567 | 745 |
+| Views | 30 | 117 | 162 |
+| Unique visitors¹ | 19 | 81 | 117 |
+| Clones | 188 | 581 | 760 |
 | Stars gained | 0 | 1 | 3 |
 | Release downloads gained | 0 | 0 | 0 |
 
@@ -23,14 +23,14 @@ _Updated 2026-12-06T11:49:32Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-06-22 (168 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-06-22 (169 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
-| Views | 162 | 28.9 |
-| Unique visitors¹ | 117 | 20.9 |
-| Clones | 745 | 133.0 |
-| Unique cloners¹ | 543 | 97.0 |
+| Views | 162 | 28.8 |
+| Unique visitors¹ | 117 | 20.8 |
+| Clones | 760 | 134.9 |
+| Unique cloners¹ | 553 | 98.2 |
 | Stars gained | 3 | 0.5 |
 | Release downloads gained | 0 | 0.0 |
 
@@ -39,15 +39,15 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▁▁▄▂▂▃▁▁▁▁▁█▃▁▁▁▂▁▁▆▂▁▁▂▂▃▂▁▁·  (30 total)
-clones █▁▁▁▅▇▁▁▅▃▁▆▅▂▂▂▁▂▆▁▁▂▅▂▂▂▂▁▁·  (199 total)
+views  ▁▄▂▂▃▁▁▁▁▁█▃▁▁▁▂▁▁▆▂▁▁▂▂▃▂▁▁▁·  (30 total)
+clones ▁▁▁▅█▁▁▅▃▁▇▆▂▂▂▁▂▇▁▁▃▅▂▂▂▂▁▁▆·  (188 total)
 ```
 
 ('·' = day without data)
 
-Stars: **3** (+0 in 30 d, +0 in 7 d)Next milestone **10★**: ~2028-06-12 (linear, 0.0126★/day) · ~2027-07-03 (exponential) — naive 90-day extrapolation²
+Stars: **3** (+0 in 30 d, +0 in 7 d)Next milestone **10★**: ~2028-06-30 (linear, 0.0122★/day) · ~2027-07-11 (exponential) — naive 90-day extrapolation²
 
-**Conversion funnel (30 d):** 19 unique visitors → 139 unique cloners → 0 stars gained → 0 downloads gained
+**Conversion funnel (30 d):** 19 unique visitors → 134 unique cloners → 0 stars gained → 0 downloads gained
 
 ## Where visitors come from (14-day window)
 
@@ -93,7 +93,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-openbis-mcp-server-2026-12-06.md](reports/biterik-openbis-mcp-server-2026-12-06.md)
+[reports/biterik-openbis-mcp-server-2026-12-07.md](reports/biterik-openbis-mcp-server-2026-12-07.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
