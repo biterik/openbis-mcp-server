@@ -7,34 +7,34 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-09T16:35:03Z",
-  "date": "2026-12-09",
+  "collected_at": "2026-12-10T18:03:18Z",
+  "date": "2026-12-10",
   "derived": {
-    "clones_last_30d": 232,
-    "clones_last_7d": 69,
+    "clones_last_30d": 231,
+    "clones_last_7d": 65,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 141,
-      "unique_visitors": 16
+      "unique_cloners": 140,
+      "unique_visitors": 15
     },
-    "history_days": 172,
+    "history_days": 173,
     "per_30d": {
-      "clones": 141.8,
+      "clones": 140.9,
       "downloads_gained": 0.0,
       "stars_gained": 0.5,
-      "unique_cloners": 98.9,
-      "unique_visitors": 20.5,
-      "views": 28.4
+      "unique_cloners": 98.4,
+      "unique_visitors": 20.4,
+      "views": 28.3
     },
     "repo_created_at": "2026-05-05T12:19:10Z",
     "star_forecast": {
-      "eta_exponential": "2027-07-30",
-      "eta_linear": "2028-08-11",
+      "eta_exponential": "2027-08-10",
+      "eta_linear": "2028-09-05",
       "next_milestone": 10,
-      "stars_per_day": 0.0114
+      "stars_per_day": 0.011
     },
     "stars_gained_30d": 0,
     "stars_gained_7d": 0,
@@ -47,18 +47,18 @@
       "unique_visitors": 117,
       "views": 162
     },
-    "tracking_days": 171,
+    "tracking_days": 172,
     "tracking_since": "2026-06-22",
-    "views_last_30d": 27,
-    "views_last_7d": 1,
-    "views_prev_7d": 11,
+    "views_last_30d": 26,
+    "views_last_7d": 0,
+    "views_prev_7d": 6,
     "windows": {
       "30d": {
-        "clones": 232,
+        "clones": 231,
         "downloads_gained": 0,
         "stars_gained": 0,
-        "unique_visitors": 16,
-        "views": 27
+        "unique_visitors": 15,
+        "views": 26
       },
       "365d": {
         "clones": 808,
@@ -68,11 +68,11 @@
         "views": 162
       },
       "90d": {
-        "clones": 625,
+        "clones": 624,
         "downloads_gained": 0,
         "stars_gained": 1,
-        "unique_visitors": 77,
-        "views": 111
+        "unique_visitors": 75,
+        "views": 109
       }
     }
   },
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 2,
-    "pushed_at": "2026-12-08T14:20:18Z",
-    "size_kb": 291
+    "pushed_at": "2026-12-09T16:35:08Z",
+    "size_kb": 292
   },
   "popularity": {
     "forks": 1,
