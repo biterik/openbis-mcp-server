@@ -7,22 +7,22 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-11T19:27:04Z",
-  "date": "2026-12-11",
+  "collected_at": "2026-12-12T18:05:09Z",
+  "date": "2026-12-12",
   "derived": {
-    "clones_last_30d": 227,
-    "clones_last_7d": 74,
+    "clones_last_30d": 208,
+    "clones_last_7d": 76,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 136,
+      "unique_cloners": 126,
       "unique_visitors": 15
     },
-    "history_days": 174,
+    "history_days": 175,
     "per_30d": {
-      "clones": 141.8,
+      "clones": 141.6,
       "downloads_gained": 0.0,
       "stars_gained": 0.5,
       "unique_cloners": 98.8,
@@ -31,48 +31,48 @@
     },
     "repo_created_at": "2026-05-05T12:19:10Z",
     "star_forecast": {
-      "eta_exponential": "2027-08-22",
-      "eta_linear": "2028-10-03",
+      "eta_exponential": "2027-09-04",
+      "eta_linear": "2028-11-03",
       "next_milestone": 10,
-      "stars_per_day": 0.0106
+      "stars_per_day": 0.0101
     },
     "stars_gained_30d": 0,
     "stars_gained_7d": 0,
     "stars_now": 3,
     "totals": {
-      "clones": 818,
+      "clones": 821,
       "downloads_gained": 0,
       "stars_gained": 3,
-      "unique_cloners": 570,
-      "unique_visitors": 118,
-      "views": 163
+      "unique_cloners": 573,
+      "unique_visitors": 119,
+      "views": 164
     },
-    "tracking_days": 173,
+    "tracking_days": 174,
     "tracking_since": "2026-06-22",
-    "views_last_30d": 26,
-    "views_last_7d": 1,
+    "views_last_30d": 25,
+    "views_last_7d": 2,
     "views_prev_7d": 5,
     "windows": {
       "30d": {
-        "clones": 227,
+        "clones": 208,
         "downloads_gained": 0,
         "stars_gained": 0,
         "unique_visitors": 15,
-        "views": 26
+        "views": 25
       },
       "365d": {
-        "clones": 818,
+        "clones": 821,
         "downloads_gained": 0,
         "stars_gained": 3,
-        "unique_visitors": 118,
-        "views": 163
+        "unique_visitors": 119,
+        "views": 164
       },
       "90d": {
-        "clones": 632,
+        "clones": 633,
         "downloads_gained": 0,
         "stars_gained": 1,
-        "unique_visitors": 76,
-        "views": 110
+        "unique_visitors": 77,
+        "views": 111
       }
     }
   },
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 2,
-    "pushed_at": "2026-12-10T18:03:22Z",
-    "size_kb": 294
+    "pushed_at": "2026-12-11T19:27:08Z",
+    "size_kb": 295
   },
   "popularity": {
     "forks": 1,
@@ -112,14 +112,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-11-26": {
-        "count": 1,
-        "uniques": 1
-      },
-      "2026-11-27": {
-        "count": 1,
-        "uniques": 1
-      },
       "2026-11-28": {
         "count": 6,
         "uniques": 6
@@ -167,46 +159,25 @@
       "2026-12-09": {
         "count": 10,
         "uniques": 6
+      },
+      "2026-12-10": {
+        "count": 2,
+        "uniques": 2
+      },
+      "2026-12-11": {
+        "count": 1,
+        "uniques": 1
       }
     },
     "paths": [
       {
-        "count": 11,
+        "count": 7,
         "path": "/biterik/openbis-mcp-server",
-        "uniques": 5
-      },
-      {
-        "count": 1,
-        "path": "/biterik/openbis-mcp-server/commits/main",
-        "uniques": 1
-      },
-      {
-        "count": 1,
-        "path": "/biterik/openbis-mcp-server/forks",
-        "uniques": 1
-      }
-    ],
-    "referrers": [
-      {
-        "count": 3,
-        "referrer": "teams.public.onecdn.static.microsoft",
         "uniques": 2
-      },
-      {
-        "count": 1,
-        "referrer": "Google",
-        "uniques": 1
       }
     ],
+    "referrers": [],
     "views": {
-      "2026-11-26": {
-        "count": 6,
-        "uniques": 3
-      },
-      "2026-11-27": {
-        "count": 1,
-        "uniques": 1
-      },
       "2026-11-28": {
         "count": 0,
         "uniques": 0
@@ -252,6 +223,14 @@
         "uniques": 0
       },
       "2026-12-09": {
+        "count": 1,
+        "uniques": 1
+      },
+      "2026-12-10": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-11": {
         "count": 1,
         "uniques": 1
       }
