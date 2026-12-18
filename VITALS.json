@@ -7,61 +7,61 @@
     "prs_merged_30d": 0,
     "prs_opened_30d": 0
   },
-  "collected_at": "2026-12-17T09:44:14Z",
-  "date": "2026-12-17",
+  "collected_at": "2026-12-18T09:30:28Z",
+  "date": "2026-12-18",
   "derived": {
-    "clones_last_30d": 245,
-    "clones_last_7d": 65,
+    "clones_last_30d": 229,
+    "clones_last_7d": 66,
     "downloads_gained_30d": 0,
     "downloads_total": 0,
     "funnel_30d": {
       "downloads_gained": 0,
       "stars_gained": 0,
-      "unique_cloners": 144,
-      "unique_visitors": 18
+      "unique_cloners": 134,
+      "unique_visitors": 16
     },
-    "history_days": 180,
+    "history_days": 181,
     "per_30d": {
-      "clones": 148.3,
+      "clones": 147.8,
       "downloads_gained": 0.0,
       "stars_gained": 0.5,
-      "unique_cloners": 102.6,
-      "unique_visitors": 20.4,
-      "views": 28.0
+      "unique_cloners": 102.3,
+      "unique_visitors": 20.3,
+      "views": 27.8
     },
     "repo_created_at": "2026-05-05T12:19:10Z",
     "star_forecast": {
-      "eta_exponential": "2027-12-15",
-      "eta_linear": "2029-06-25",
+      "eta_exponential": "2028-01-15",
+      "eta_linear": "2029-09-06",
       "next_milestone": 10,
-      "stars_per_day": 0.0076
+      "stars_per_day": 0.007
     },
     "stars_gained_30d": 0,
     "stars_gained_7d": 0,
     "stars_now": 3,
     "totals": {
-      "clones": 885,
+      "clones": 887,
       "downloads_gained": 0,
       "stars_gained": 3,
-      "unique_cloners": 612,
+      "unique_cloners": 614,
       "unique_visitors": 122,
       "views": 167
     },
-    "tracking_days": 179,
+    "tracking_days": 180,
     "tracking_since": "2026-06-22",
-    "views_last_30d": 28,
-    "views_last_7d": 4,
-    "views_prev_7d": 1,
+    "views_last_30d": 20,
+    "views_last_7d": 3,
+    "views_prev_7d": 2,
     "windows": {
       "30d": {
-        "clones": 245,
+        "clones": 229,
         "downloads_gained": 0,
         "stars_gained": 0,
-        "unique_visitors": 18,
-        "views": 28
+        "unique_visitors": 16,
+        "views": 20
       },
       "365d": {
-        "clones": 885,
+        "clones": 887,
         "downloads_gained": 0,
         "stars_gained": 3,
         "unique_visitors": 122,
@@ -71,8 +71,8 @@
         "clones": 649,
         "downloads_gained": 0,
         "stars_gained": 1,
-        "unique_visitors": 73,
-        "views": 104
+        "unique_visitors": 72,
+        "views": 103
       }
     }
   },
@@ -83,8 +83,8 @@
     "default_branch": "main",
     "fork": false,
     "open_issues": 2,
-    "pushed_at": "2026-12-16T14:17:54Z",
-    "size_kb": 302
+    "pushed_at": "2026-12-17T09:44:19Z",
+    "size_kb": 304
   },
   "popularity": {
     "forks": 1,
@@ -112,10 +112,6 @@
   "schema_version": 1,
   "traffic": {
     "clones": {
-      "2026-12-03": {
-        "count": 4,
-        "uniques": 4
-      },
       "2026-12-04": {
         "count": 1,
         "uniques": 1
@@ -167,21 +163,21 @@
       "2026-12-16": {
         "count": 6,
         "uniques": 4
+      },
+      "2026-12-17": {
+        "count": 2,
+        "uniques": 2
       }
     },
     "paths": [
       {
-        "count": 6,
+        "count": 5,
         "path": "/biterik/openbis-mcp-server",
         "uniques": 2
       }
     ],
     "referrers": [],
     "views": {
-      "2026-12-03": {
-        "count": 1,
-        "uniques": 1
-      },
       "2026-12-04": {
         "count": 0,
         "uniques": 0
@@ -231,6 +227,10 @@
         "uniques": 2
       },
       "2026-12-16": {
+        "count": 0,
+        "uniques": 0
+      },
+      "2026-12-17": {
         "count": 0,
         "uniques": 0
       }
